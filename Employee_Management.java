@@ -3,9 +3,10 @@ import java.util.*;
 public class Employee_Management {
 void add(List<Employee> list, Scanner s)
 {
+	System.out.println("Enter 3 for Exit");
 	System.out.println("Enter 2 for Part-time");
 	System.out.println("Enter 1 for Full-time");
-	System.out.println("Enter 3 for Exit");
+	
 	System.out.println("Enter the choice");
 	int n=s.nextInt();
 	switch(n)
